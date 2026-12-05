@@ -1,0 +1,272 @@
+{
+  "document_id": "0a66b04e7780bc93",
+  "source_file": "samples/bank_statement_2026_q3_scan.png",
+  "ocr_backend": "docling",
+  "page_count": 1,
+  "review_threshold": 0.85,
+  "document": {
+    "doc_type": "bank_statement",
+    "bank_name": {
+      "value": "Synthetic B Bank Ltd",
+      "confidence": 0.5387,
+      "status": "needs_review",
+      "evidence": {
+        "page": 1,
+        "text": "Synthetic B Bank Ltd",
+        "ocr_confidence": 0.9976
+      },
+      "issues": [
+        "IFSC SYNB belongs to 'Synthetic Bank Ltd'"
+      ]
+    },
+    "account_holder": {
+      "value": "RAHUL ESWARAN",
+      "confidence": 0.9886,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Account Holder: RAHUL ESWARAN",
+        "ocr_confidence": 0.9886
+      },
+      "issues": []
+    },
+    "account_number": {
+      "value": "50100123456789",
+      "confidence": 0.9863,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "AccountNumber: 50100123456789",
+        "ocr_confidence": 0.9863
+      },
+      "issues": []
+    },
+    "ifsc": {
+      "value": "SYNB0001234",
+      "confidence": 0.9999,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "IFSC:SYNB0001234",
+        "ocr_confidence": 0.9999
+      },
+      "issues": []
+    },
+    "period_start": {
+      "value": "2026-08-01",
+      "confidence": 0.9822,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Statement Period: 01/08/2026 to 31/10/2026",
+        "ocr_confidence": 0.9822
+      },
+      "issues": []
+    },
+    "period_end": {
+      "value": "2026-10-31",
+      "confidence": 0.9822,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Statement Period: 01/08/2026 to 31/10/2026",
+        "ocr_confidence": 0.9822
+      },
+      "issues": []
+    },
+    "opening_balance": {
+      "value": "125000.00",
+      "confidence": 0.9753,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Opening Balance: 1,25,000.00",
+        "ocr_confidence": 0.9753
+      },
+      "issues": []
+    },
+    "closing_balance": {
+      "value": "184055.06",
+      "confidence": 0.9997,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Closing Balance: 1,84,055.06",
+        "ocr_confidence": 0.9997
+      },
+      "issues": []
+    },
+    "transactions": {
+      "value": [
+        {
+          "date": "2026-08-01",
+          "description": "NEFT SALARY ACME SYNTHETIC TECHNOLOG",
+          "debit": null,
+          "credit": "70500.00",
+          "balance": "195500.00"
+        },
+        {
+          "date": "2026-08-03",
+          "description": "SI LOAN EMI SYNTH FINANCE",
+          "debit": "18500.00",
+          "credit": null,
+          "balance": "177000.00"
+        },
+        {
+          "date": "2026-08-05",
+          "description": "UPI/RENT/LANDLORD",
+          "debit": "22000.00",
+          "credit": null,
+          "balance": "155000.00"
+        },
+        {
+          "date": "2026-08-08",
+          "description": "UPI/GROCERY MART",
+          "debit": "893.99",
+          "credit": null,
+          "balance": "154106.01"
+        },
+        {
+          "date": "2026-08-11",
+          "description": "UPI/GROCERY MART",
+          "debit": "3295.99",
+          "credit": null,
+          "balance": "150810.02"
+        },
+        {
+          "date": "2026-08-17",
+          "description": "UPI/GROCERY MART",
+          "debit": "4456.00",
+          "credit": null,
+          "balance": "146354.02"
+        },
+        {
+          "date": "2026-08-19",
+          "description": "ATM WDL",
+          "debit": "1004.50",
+          "credit": null,
+          "balance": "145349.52"
+        },
+        {
+          "date": "2026-09-01",
+          "description": "NEFT SALARY ACME SYNTHETIC TECHNOLOG",
+          "debit": null,
+          "credit": "70500.00",
+          "balance": "215849.52"
+        },
+        {
+          "date": "2026-09-03",
+          "description": "SI LOAN EMI SYNTH FINANCE",
+          "debit": "18500.00",
+          "credit": null,
+          "balance": "197349.52"
+        },
+        {
+          "date": "2026-09-05",
+          "description": "UPI/RENT/LANDLORD",
+          "debit": "22000.00",
+          "credit": null,
+          "balance": "175349.52"
+        },
+        {
+          "date": "2026-09-09",
+          "description": "UPI/GROCERY MART",
+          "debit": "3777.00",
+          "credit": null,
+          "balance": "171572.52"
+        },
+        {
+          "date": "2026-09-14",
+          "description": "UPI/GROCERY MART",
+          "debit": "2128.99",
+          "credit": null,
+          "balance": "169443.53"
+        },
+        {
+          "date": "2026-09-16",
+          "description": "IMPS REFUND ONLINE STORE",
+          "debit": null,
+          "credit": "1299.00",
+          "balance": "170742.53"
+        },
+        {
+          "date": "2026-09-24",
+          "description": "ATM WDL",
+          "debit": "5027.99",
+          "credit": null,
+          "balance": "165714.54"
+        },
+        {
+          "date": "2026-09-27",
+          "description": "UPI/GROCERYMART",
+          "debit": "706.00",
+          "credit": null,
+          "balance": "165008.54"
+        },
+        {
+          "date": "2026-10-01",
+          "description": "NEFT SALARY ACME SYNTHETIC TECHNOLOG",
+          "debit": null,
+          "credit": "70500.00",
+          "balance": "235508.54"
+        },
+        {
+          "date": "2026-10-03",
+          "description": "SI LOAN EMI SYNTH FINANCE",
+          "debit": "18500.00",
+          "credit": null,
+          "balance": "217008.54"
+        },
+        {
+          "date": "2026-10-05",
+          "description": "UPI/RENT/LANDLORD",
+          "debit": "22000.00",
+          "credit": null,
+          "balance": "195008.54"
+        },
+        {
+          "date": "2026-10-11",
+          "description": "UPI/GROCERY MART",
+          "debit": "1481.99",
+          "credit": null,
+          "balance": "193526.55"
+        },
+        {
+          "date": "2026-10-16",
+          "description": "POS FUEL STATION",
+          "debit": "4976.50",
+          "credit": null,
+          "balance": "188550.05"
+        },
+        {
+          "date": "2026-10-20",
+          "description": "POS FUEL STATION",
+          "debit": "1144.99",
+          "credit": null,
+          "balance": "187405.06"
+        },
+        {
+          "date": "2026-10-24",
+          "description": "UPI/GROCERY MART",
+          "debit": "3350.00",
+          "credit": null,
+          "balance": "184055.06"
+        }
+      ],
+      "confidence": 0.9301,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "22 rows; first: 01/08/2026 NEFT SALARY ACME SYNTHETIC TECHNOLOG 70,500.00 1,95,500.00",
+        "ocr_confidence": 0.9301
+      },
+      "issues": []
+    }
+  },
+  "overall_confidence": 0.5387,
+  "fields_needing_review": [
+    "bank_name"
+  ],
+  "status": "pending_review",
+  "processed_at": "2026-12-05T12:50:14.041632Z"
+}

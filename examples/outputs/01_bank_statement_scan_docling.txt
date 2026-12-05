@@ -1,0 +1,19 @@
+file        bank_statement_2026_q3_scan.png
+doc type    bank_statement
+OCR         docling
+status      pending_review
+overall     0.539  (lowest field confidence)
+
+field                      conf  status         value
+bank_name                 0.539  needs_review   Synthetic B Bank Ltd
+                                 ! IFSC SYNB belongs to 'Synthetic Bank Ltd'
+account_holder            0.989  auto_accepted  RAHUL ESWARAN
+account_number            0.986  auto_accepted  50100123456789
+ifsc                      1.000  auto_accepted  SYNB0001234
+period_start              0.982  auto_accepted  2026-08-01
+period_end                0.982  auto_accepted  2026-10-31
+opening_balance           0.975  auto_accepted  125000.00
+closing_balance           1.000  auto_accepted  184055.06
+transactions              0.930  auto_accepted  22 rows
+
+JSON written to /Users/shekhar/Work/new AI projects/lendlens/examples/outputs/bank_statement_2026_q3_scan.json

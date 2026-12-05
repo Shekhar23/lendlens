@@ -1,0 +1,24 @@
+salary_slip_2026_10_tampered.pdf: pending_review, 3 fields queued
+
+  #1 gross_earnings     conf=0.60 value=85000.00
+     evidence: Gross Earnings: 85,000.00 Total Deductions: 14,500.00
+     issue:    gross 85000.00 - deductions 14500.00 = 70500.00, but net pay reads 97500.00
+  #2 total_deductions   conf=0.60 value=14500.00
+     evidence: Gross Earnings: 85,000.00 Total Deductions: 14,500.00
+     issue:    gross 85000.00 - deductions 14500.00 = 70500.00, but net pay reads 97500.00
+  #3 net_pay            conf=0.60 value=97500.00
+     evidence: Net Pay: Rs. 97,500.00
+     issue:    gross 85000.00 - deductions 14500.00 = 70500.00, but net pay reads 97500.00
+
+reviewer approves gross_earnings and total_deductions
+reviewer tries to save 'seventy thousand' as net pay
+  rejected: invalid value for net_pay: Input should be a valid decimal
+reviewer corrects net_pay to 70500.00
+
+document status: reviewed
+net_pay: 70500.00 (human_corrected)
+
+audit trail:
+  gross_earnings     approved  extracted=85000.00 final=85000.00 by asha at 2026-12-05T12:50:34+00:00
+  total_deductions   approved  extracted=14500.00 final=14500.00 by asha at 2026-12-05T12:50:34+00:00
+  net_pay            corrected extracted=97500.00 final=70500.00 by asha at 2026-12-05T12:50:34+00:00  note: gross - deductions; matches NEFT salary credit

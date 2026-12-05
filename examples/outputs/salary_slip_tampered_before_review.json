@@ -1,0 +1,112 @@
+{
+  "document_id": "322c89a4c8e573f6",
+  "source_file": "/Users/shekhar/Work/new AI projects/lendlens/samples/salary_slip_2026_10_tampered.pdf",
+  "ocr_backend": "pdftext",
+  "page_count": 1,
+  "review_threshold": 0.85,
+  "document": {
+    "doc_type": "salary_slip",
+    "employer_name": {
+      "value": "Acme Synthetic Technologies Pvt Ltd",
+      "confidence": 0.9,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Acme Synthetic Technologies Pvt Ltd",
+        "ocr_confidence": 1.0
+      },
+      "issues": []
+    },
+    "employee_name": {
+      "value": "RAHUL ESWARAN",
+      "confidence": 1.0,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Employee Name: RAHUL ESWARAN Employee ID: EMP-04217",
+        "ocr_confidence": 1.0
+      },
+      "issues": []
+    },
+    "employee_id": {
+      "value": "EMP-04217",
+      "confidence": 1.0,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Employee Name: RAHUL ESWARAN Employee ID: EMP-04217",
+        "ocr_confidence": 1.0
+      },
+      "issues": []
+    },
+    "employee_pan": {
+      "value": "ABCPE1234F",
+      "confidence": 1.0,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "PAN: ABCPE1234F Bank A/c: 50100123456789",
+        "ocr_confidence": 1.0
+      },
+      "issues": []
+    },
+    "pay_period": {
+      "value": "2026-10",
+      "confidence": 1.0,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "Salary Slip for the month of October 2026",
+        "ocr_confidence": 1.0
+      },
+      "issues": []
+    },
+    "gross_earnings": {
+      "value": "85000.00",
+      "confidence": 0.6,
+      "status": "needs_review",
+      "evidence": {
+        "page": 1,
+        "text": "Gross Earnings: 85,000.00 Total Deductions: 14,500.00",
+        "ocr_confidence": 1.0
+      },
+      "issues": [
+        "gross 85000.00 - deductions 14500.00 = 70500.00, but net pay reads 97500.00"
+      ]
+    },
+    "total_deductions": {
+      "value": "14500.00",
+      "confidence": 0.6,
+      "status": "needs_review",
+      "evidence": {
+        "page": 1,
+        "text": "Gross Earnings: 85,000.00 Total Deductions: 14,500.00",
+        "ocr_confidence": 1.0
+      },
+      "issues": [
+        "gross 85000.00 - deductions 14500.00 = 70500.00, but net pay reads 97500.00"
+      ]
+    },
+    "net_pay": {
+      "value": "97500.00",
+      "confidence": 0.6,
+      "status": "needs_review",
+      "evidence": {
+        "page": 1,
+        "text": "Net Pay: Rs. 97,500.00",
+        "ocr_confidence": 1.0
+      },
+      "issues": [
+        "gross 85000.00 - deductions 14500.00 = 70500.00, but net pay reads 97500.00"
+      ]
+    }
+  },
+  "overall_confidence": 0.6,
+  "fields_needing_review": [
+    "gross_earnings",
+    "total_deductions",
+    "net_pay"
+  ],
+  "status": "pending_review",
+  "processed_at": "2026-12-05T12:50:34.220165Z"
+}

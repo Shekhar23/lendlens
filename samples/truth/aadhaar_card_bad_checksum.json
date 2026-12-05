@@ -1,0 +1,10 @@
+{
+  "doc_type": "aadhaar_card",
+  "fields": {
+    "aadhaar_number_masked": "XXXX XXXX 0125",
+    "name": "RAHUL ESWARAN",
+    "date_of_birth": "1990-03-14",
+    "gender": "MALE",
+    "address": "12 Lake View Road, Indiranagar, Bengaluru, Karnataka - 560038"
+  }
+}

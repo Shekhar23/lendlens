@@ -1,0 +1,7 @@
+uploaded aadhaar_card_bad_checksum.pdf -> document 1a99aee2bc3a0d3a  (http://127.0.0.1:8000/documents/1a99aee2bc3a0d3a)
+status pending_review, needs review: ['aadhaar_number_masked']
+
+#1 aadhaar_number_masked conf=0.5 value='XXXX XXXX 0125'
+  issues: ['Aadhaar checksum (Verhoeff) failed']
+  wrong number -> 422 Aadhaar checksum (Verhoeff) failed
+  correct -> document status reviewed

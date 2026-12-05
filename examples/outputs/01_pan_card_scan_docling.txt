@@ -1,0 +1,15 @@
+file        pan_card_scan.png
+doc type    pan_card
+OCR         docling
+status      pending_review
+overall     0.475  (lowest field confidence)
+
+field                      conf  status         value
+pan                       0.570  needs_review   ABCPE1234F
+                                 ! 5th character 'E' does not match surname 'RAHULESWARAN'
+name                      0.475  needs_review   RAHULESWARAN
+                                 ! Name has a single word; expected first and last name
+father_name               0.947  auto_accepted  KRISHNA ESWARAN
+date_of_birth             0.950  auto_accepted  1990-03-14
+
+JSON written to /Users/shekhar/Work/new AI projects/lendlens/examples/outputs/pan_card_scan.json

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lendlens"
+version = "0.1.0"
+description = "Loan document intelligence: OCR KYC docs, salary slips and bank statements into validated JSON with per-field confidence and a human review queue."
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.6",
+    "pypdfium2>=4.0",
+    "pillow>=10.0",
+    "reportlab>=4.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+docling = ["docling>=2.0"]
+paddle = ["paddleocr>=2.7", "paddlepaddle>=2.6"]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+lendlens = "lendlens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

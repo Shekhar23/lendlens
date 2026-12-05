@@ -1,0 +1,9 @@
+{
+  "doc_type": "pan_card",
+  "fields": {
+    "pan": "ABCPE1234F",
+    "name": "RAHUL ESWARAN",
+    "father_name": "KRISHNA ESWARAN",
+    "date_of_birth": "1990-03-14"
+  }
+}

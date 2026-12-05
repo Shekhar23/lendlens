@@ -1,0 +1,13 @@
+{
+  "doc_type": "salary_slip",
+  "fields": {
+    "employer_name": "Acme Synthetic Technologies Pvt Ltd",
+    "employee_name": "RAHUL ESWARAN",
+    "employee_id": "EMP-04217",
+    "employee_pan": "ABCPE1234F",
+    "pay_period": "2026-10",
+    "gross_earnings": "85000.00",
+    "total_deductions": "14500.00",
+    "net_pay": "70500.00"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "doc_type": "bank_statement",
+  "fields": {
+    "bank_name": "Synthetic Bank Ltd",
+    "account_holder": "RAHUL ESWARAN",
+    "account_number": "50100123456789",
+    "ifsc": "SYNB0001234",
+    "period_start": "2026-08-01",
+    "period_end": "2026-10-31",
+    "opening_balance": "125000.00",
+    "closing_balance": "184055.06",
+    "transactions": [
+      {
+        "date": "2026-08-01",
+        "description": "NEFT SALARY ACME SYNTHETIC TECHNOLOG",
+        "debit": null,
+        "credit": "70500.00",
+        "balance": "195500.00"
+      },
+      {
+        "date": "2026-08-03",
+        "description": "SI LOAN EMI SYNTH FINANCE",
+        "debit": "18500.00",
+        "credit": null,
+        "balance": "177000.00"
+      },
+      {
+        "date": "2026-08-05",
+        "description": "UPI/RENT/LANDLORD",
+        "debit": "22000.00",
+        "credit": null,
+        "balance": "155000.00"
+      },
+      {
+        "date": "2026-08-08",
+        "description": "UPI/GROCERY MART",
+        "debit": "893.99",
+        "credit": null,
+        "balance": "154106.01"
+      },
+      {
+        "date": "2026-08-11",
+        "description": "UPI/GROCERY MART",
+        "debit": "3295.99",
+        "credit": null,
+        "balance": "150810.02"
+      },
+      {
+        "date": "2026-08-17",
+        "description": "UPI/GROCERY MART",
+        "debit": "4456.00",
+        "credit": null,
+        "balance": "146354.02"
+      },
+      {
+        "date": "2026-08-19",
+        "description": "ATM WDL",
+        "debit": "1004.50",
+        "credit": null,
+        "balance": "145349.52"
+      },
+      {
+        "date": "2026-09-01",
+        "description": "NEFT SALARY ACME SYNTHETIC TECHNOLOG",
+        "debit": null,
+        "credit": "70500.00",
+        "balance": "215849.52"
+      },
+      {
+        "date": "2026-09-03",
+        "description": "SI LOAN EMI SYNTH FINANCE",
+        "debit": "18500.00",
+        "credit": null,
+        "balance": "197349.52"
+      },
+      {
+        "date": "2026-09-05",
+        "description": "UPI/RENT/LANDLORD",
+        "debit": "22000.00",
+        "credit": null,
+        "balance": "175349.52"
+      },
+      {
+        "date": "2026-09-09",
+        "description": "UPI/GROCERY MART",
+        "debit": "3777.00",
+        "credit": null,
+        "balance": "171572.52"
+      },
+      {
+        "date": "2026-09-14",
+        "description": "UPI/GROCERY MART",
+        "debit": "2128.99",
+        "credit": null,
+        "balance": "169443.53"
+      },
+      {
+        "date": "2026-09-16",
+        "description": "IMPS REFUND ONLINE STORE",
+        "debit": null,
+        "credit": "1299.00",
+        "balance": "170742.53"
+      },
+      {
+        "date": "2026-09-24",
+        "description": "ATM WDL",
+        "debit": "5027.99",
+        "credit": null,
+        "balance": "165714.54"
+      },
+      {
+        "date": "2026-09-27",
+        "description": "UPI/GROCERY MART",
+        "debit": "706.00",
+        "credit": null,
+        "balance": "165008.54"
+      },
+      {
+        "date": "2026-10-01",
+        "description": "NEFT SALARY ACME SYNTHETIC TECHNOLOG",
+        "debit": null,
+        "credit": "70500.00",
+        "balance": "235508.54"
+      },
+      {
+        "date": "2026-10-03",
+        "description": "SI LOAN EMI SYNTH FINANCE",
+        "debit": "18500.00",
+        "credit": null,
+        "balance": "217008.54"
+      },
+      {
+        "date": "2026-10-05",
+        "description": "UPI/RENT/LANDLORD",
+        "debit": "22000.00",
+        "credit": null,
+        "balance": "195008.54"
+      },
+      {
+        "date": "2026-10-11",
+        "description": "UPI/GROCERY MART",
+        "debit": "1481.99",
+        "credit": null,
+        "balance": "193526.55"
+      },
+      {
+        "date": "2026-10-16",
+        "description": "POS FUEL STATION",
+        "debit": "4976.50",
+        "credit": null,
+        "balance": "188550.05"
+      },
+      {
+        "date": "2026-10-20",
+        "description": "POS FUEL STATION",
+        "debit": "1144.99",
+        "credit": null,
+        "balance": "187405.06"
+      },
+      {
+        "date": "2026-10-24",
+        "description": "UPI/GROCERY MART",
+        "debit": "3350.00",
+        "credit": null,
+        "balance": "184055.06"
+      }
+    ]
+  }
+}

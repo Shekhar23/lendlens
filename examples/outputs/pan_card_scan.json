@@ -1,0 +1,65 @@
+{
+  "document_id": "5b7baf6101f2cad4",
+  "source_file": "samples/pan_card_scan.png",
+  "ocr_backend": "docling",
+  "page_count": 1,
+  "review_threshold": 0.85,
+  "document": {
+    "doc_type": "pan_card",
+    "pan": {
+      "value": "ABCPE1234F",
+      "confidence": 0.57,
+      "status": "needs_review",
+      "evidence": {
+        "page": 1,
+        "text": "ABCPE1234F",
+        "ocr_confidence": 1.0
+      },
+      "issues": [
+        "5th character 'E' does not match surname 'RAHULESWARAN'"
+      ]
+    },
+    "name": {
+      "value": "RAHULESWARAN",
+      "confidence": 0.475,
+      "status": "needs_review",
+      "evidence": {
+        "page": 1,
+        "text": "RAHULESWARAN",
+        "ocr_confidence": 1.0
+      },
+      "issues": [
+        "Name has a single word; expected first and last name"
+      ]
+    },
+    "father_name": {
+      "value": "KRISHNA ESWARAN",
+      "confidence": 0.9469,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "KRISHNA ESWARAN",
+        "ocr_confidence": 0.9967
+      },
+      "issues": []
+    },
+    "date_of_birth": {
+      "value": "1990-03-14",
+      "confidence": 0.95,
+      "status": "auto_accepted",
+      "evidence": {
+        "page": 1,
+        "text": "14/03/1990",
+        "ocr_confidence": 1.0
+      },
+      "issues": []
+    }
+  },
+  "overall_confidence": 0.475,
+  "fields_needing_review": [
+    "pan",
+    "name"
+  ],
+  "status": "pending_review",
+  "processed_at": "2026-12-05T12:50:32.198213Z"
+}

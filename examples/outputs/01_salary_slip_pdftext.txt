@@ -1,0 +1,17 @@
+file        salary_slip_2026_10.pdf
+doc type    salary_slip
+OCR         pdftext
+status      auto_approved
+overall     0.900  (lowest field confidence)
+
+field                      conf  status         value
+employer_name             0.900  auto_accepted  Acme Synthetic Technologies Pvt Ltd
+employee_name             1.000  auto_accepted  RAHUL ESWARAN
+employee_id               1.000  auto_accepted  EMP-04217
+employee_pan              1.000  auto_accepted  ABCPE1234F
+pay_period                1.000  auto_accepted  2026-10
+gross_earnings            1.000  auto_accepted  85000.00
+total_deductions          1.000  auto_accepted  14500.00
+net_pay                   1.000  auto_accepted  70500.00
+
+JSON written to /Users/shekhar/Work/new AI projects/lendlens/examples/outputs/salary_slip_2026_10.json
